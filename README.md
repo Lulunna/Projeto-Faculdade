@@ -13,4 +13,4 @@ O **code6** é uma plataforma web voltada para a área de educação financeira.
 * João Pedro Lima da Silva
 * Raquel Luna da Silva
 
- <img width="677" height="369" alt="logo sem fundo" src="https://github.com/user-attachments/assets/708d174e-8ec5-442c-91ed-a0e53917672e" />
+ <img width="600" height="300" alt="logo sem fundo" src="https://github.com/user-attachments/assets/708d174e-8ec5-442c-91ed-a0e53917672e" />
